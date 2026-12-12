@@ -113,10 +113,10 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset
 .work-heading{padding-bottom:54px}
 .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .work-card{display:block;width:100%;padding:0;text-align:left;color:inherit;background:none;border:0;cursor:pointer}
-.work-thumb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#171717;border:1px solid rgba(255,255,255,.09)}
-.work-thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,.06),rgba(0,0,0,.45));transition:background .35s}
+.work-thumb{position:relative;display:block;aspect-ratio:9/16;width:min(100%,300px);margin-inline:auto;overflow:hidden;background:#171717;border:1px solid rgba(255,255,255,.09)}
+.work-thumb:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(0,0,0,.06),rgba(0,0,0,.18));transition:background .35s}
 .work-thumb img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.75);transition:transform .8s var(--ease),filter .5s}
-.work-thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.work-thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;z-index:1}
 .work-card:hover .work-thumb img{transform:scale(1.06);filter:saturate(1)}
 .work-card:hover .work-thumb{border-color:rgba(229,37,42,.7)}
 .play-button{position:absolute;z-index:2;top:50%;left:50%;width:54px;height:54px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.65);border-radius:50%;font-size:13px;padding-left:3px;transform:translate(-50%,-50%);background:rgba(0,0,0,.25);backdrop-filter:blur(5px);transition:background .3s,border .3s,transform .3s}
@@ -128,6 +128,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset
 .work-open{font-size:18px;color:#777;transition:color .3s,transform .3s}
 .work-card:hover .work-open{color:var(--red);transform:translate(3px,-3px)}
 .work-category{display:block;color:var(--red);font-size:8px}
+.video-fallback{display:block;width:min(100%,300px);margin:9px auto 0;color:#999;font-size:8px;letter-spacing:.12em;text-align:right;transition:color .25s}.video-fallback:hover{color:var(--red)}
 .work-disclaimer{text-align:center;color:#666;font-size:8px;margin:48px 0 0}
 .contact{overflow:hidden;background:#090909}
 .contact-glow{position:absolute;z-index:-1;right:-15%;top:0;width:75%;height:100%;background:radial-gradient(ellipse,rgba(181,18,25,.14),transparent 66%);pointer-events:none}
@@ -235,7 +236,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset
   .skill-cloud{gap:8px}
   .skill-cloud span{font-size:10px;padding:11px 13px}
   .work-grid{grid-template-columns:1fr;gap:30px}
-  .work-thumb{aspect-ratio:16/9}
+  .work-thumb{aspect-ratio:9/16;width:min(100%,300px)}
   .work-meta strong{font-size:13px}
   .work-disclaimer{font-size:7px;margin-top:36px}
   .contact-main{padding:75px 0 65px}
@@ -385,11 +386,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset
           <article class="work-card reveal">
             <span class="work-thumb">
               <iframe
-                src="https://www.youtube.com/embed/TgGIn6ZbsK8?rel=0"
+                src="https://www.youtube-nocookie.com/embed/TgGIn6ZbsK8?rel=0"
                 title="Personal Branding Reel 01"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="autoplay; encrypted-media; picture-in-picture; web-share"
                 allowfullscreen></iframe>
             </span>
             <span class="work-meta"><span><strong>Personal Branding Reel 01</strong><small>Storytelling / Sound / Captions</small></span><span class="work-open">↗</span></span>
@@ -398,11 +399,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset
           <article class="work-card reveal">
             <span class="work-thumb">
               <iframe
-                src="https://www.youtube.com/embed/U1ABRTbmpJ4?rel=0"
+                src="https://www.youtube-nocookie.com/embed/U1ABRTbmpJ4?rel=0"
                 title="Personal Branding Reel 02"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="autoplay; encrypted-media; picture-in-picture; web-share"
                 allowfullscreen></iframe>
             </span>
             <span class="work-meta"><span><strong>Personal Branding Reel 02</strong><small>Storytelling / Sound / Captions</small></span><span class="work-open">↗</span></span>
@@ -411,11 +412,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset
           <article class="work-card reveal">
             <span class="work-thumb">
               <iframe
-                src="https://www.youtube.com/embed/Py62kZoyfqs?rel=0"
+                src="https://www.youtube-nocookie.com/embed/Py62kZoyfqs?rel=0"
                 title="Personal Branding Reel 03"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="autoplay; encrypted-media; picture-in-picture; web-share"
                 allowfullscreen></iframe>
             </span>
             <span class="work-meta"><span><strong>Personal Branding Reel 03</strong><small>Storytelling / Sound / Captions</small></span><span class="work-open">↗</span></span>
